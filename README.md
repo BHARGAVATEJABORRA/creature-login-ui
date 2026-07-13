@@ -1,7 +1,8 @@
 # 🎭 Creature Login UI
 
+[![CI](https://github.com/BHARGAVATEJABORRA/creature-login-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/BHARGAVATEJABORRA/creature-login-ui/actions/workflows/ci.yml)
 
-![React](https://img.shields.io/badge/React-18-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![GSAP](https://img.shields.io/badge/GSAP-3.13-green) ![Progress](https://img.shields.io/badge/progress-68%25-orange)
+![React](https://img.shields.io/badge/React-18-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![GSAP](https://img.shields.io/badge/GSAP-3.13-green) ![Progress](https://img.shields.io/badge/Progress-68%25-orange)
 
 **🔗 Live Demo:** [GitHub Pages](https://bhargavatejaborra.github.io/creature-login-ui/)
 
